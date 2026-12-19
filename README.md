@@ -6,7 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![Offline](https://img.shields.io/badge/Network-0%20Outbound%20Bytes-16a34a.svg)](SECURITY.md)
 
-* **Live Offline Web App:** [https://veilpdfpr.vercel.app]((https://veilpdfpr.vercel.app)) *(0 backend calls — verify in DevTools → Network tab)*
+* **Live Offline Web App:** [https://veilpdfpr.vercel.app](https://veilpdfpr.vercel.app) *(0 backend calls — verify in DevTools → Network tab)*
 * **Python CLI & Library:** `pip install -e .` (full batch automation, CI/CD audit exit codes, cross-compatible `.veil` vaults)
 
 VeilPDF is a zero-cloud PDF privacy toolkit with three core capabilities:
