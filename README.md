@@ -15,7 +15,7 @@ VeilPDF is a zero-cloud PDF privacy toolkit with three core capabilities:
 2. **Reversible AI Vault (`.veil`)** — Replaces PII with consistent typed tokens (`[PERSON_1]`, `[IBAN_1]`, `[AZ_FIN_1]`, `[EMAIL_1]`) stored locally with **AES-256-GCM** encryption (100% wire-compatible between the Browser Web App and Python CLI). Paste sanitized text into any LLM, then restore the real values in one click or command.
 3. **Fake-Redaction Leak Auditor** — Drop *any* PDF into the web app or `veilpdf audit` to catch selectable text hidden underneath black boxes, exposed PII, and leaked metadata.
 
-[./docs/demo.gif]
+<p align="center"><img src="docs/demo.gif" alt="VeilPDF Demo" width="100%" /></p>
 
 ---
 
