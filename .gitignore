@@ -11,3 +11,6 @@ venv/
 *.veil
 .DS_Store
 demo_output/
+
+node_modules/
+dist/
